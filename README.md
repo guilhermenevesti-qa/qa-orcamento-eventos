@@ -10,7 +10,7 @@ Praticar o trabalho de um Analista de Testes: entender os requisitos, planejar o
 
 - **Plano de testes:** o que será testado, como e com quais critérios.
 - **Casos de teste:** passo a passo de cada teste, com resultado esperado.
-- **Relatório de execução:** o que passou, o que falhou e por quê.
+- **Relatório de execução (em breve):** o que passou, o que falhou e por quê.
 
 ## Ferramentas
 
